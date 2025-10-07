@@ -1,0 +1,75 @@
+1)pakage shapes;
+public static shapesMain{
+private void displayHeader(){
+}
+public void displayMainMenu(){
+int sel = 0;
+while(Sel != 9){
+displayHeader();
+S.o.p("Main menu");
+S.o.p("");
+S.o.p("1. Add a Shape");
+S.o.p("2. Delete a shape");
+S.o.p("3. List Sshapes");
+S.o.p("9. exit");
+S.o.p("Enter your choice");
+Sel = in.nextInt();
+Switch (sel) {
+case 1;
+// add square
+break
+case 2;
+// add rectangle
+break;
+case 3;
+// add cube
+break;
+case 4;
+// add circle
+break;
+default:
+S.o.p("Invalid selection. try again!!!");
+}
+}
+}
+}
+private void displayShapesMenu(){
+}
+}
+
+2)abstract class
+package shapes;
+import java.util.Scanner;
+public abstract class shape {
+protected Scanner in = new Scanner(System.in);
+protected String shapeType;
+protected String shapeID;
+protected double SurfaceArea;
+abstract public void getInput();
+
+protected void getShapeID() {
+S.o.p("Enter shape ID:");
+shapeId = in.nextLine();
+}
+}
+3)
+package shapes;
+public class square extends Shape{
+double length, breath;
+public void getInput(){
+getShapeID();
+System.out.println("Enter the side length: ");
+side = in.nextDouble();
+
+4)
+package shapes;
+public class ShapesManager {
+public enum shapesTypes {square,rectangle,cube,circle};
+// Add shapes.
+public boolean AddShape(shapeTypes types)
+{
+
+return true;
+}
+
+

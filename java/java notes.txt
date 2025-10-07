@@ -1,0 +1,93 @@
+JAVA
+string
+string methods
+string,string buffer,string builder
+Array
+Array,methods
+
+(string word="let it be here";
+string word="let it be here";
+string word2="";
+system.out.prontln(word.charAT(2));
+s.o.pln(word.indexof("i"));
+s.o.pln(word.contains("invitable"));
+s.o.p(word.compareTo(word1));
+s.o.p(word.compareTo(word1));
+s.o.p(word.endswith("here"));
+s.o.p(word2.isEmpty());
+s.o.p(word2.isBlank());
+s.o.p(word1.islastIndexof('e'));
+s.o.p(word1.length));
+s.o.p(word.repeat(2));
+s.o.p(word.replace(2));
+s.o.p(word.replace('e', 'i'));
+S.o.p(word.strip));
+s.o.p(word.substring(4));
+s.o.p(word1.touppercase());
+"      ".tolowercase());
+)
+
+public class Array_x{
+public static void main(string[] args){
+int mark1=30;
+int mark2=20;
+int mark3=78;
+int []mark={30,50,70};
+int []marks=new int[5];
+marks[0]=89;
+string name;
+name="yuki";
+s.o.pln("social mark"+mark[0]");
+s.o.plm(marks[3]);
+int []num ={10,20,30,40,50,60,70};
+int []number ={23,4,55,12,7};
+int mynum[]=new int[6];
+int last []=Arrays.copyof(num,7);
+s.o.pln(Arrays.toString(
+s.o.pln(Arrays.to string(num));
+s.o.pln(Array.binarySearch(num,60));
+Arrays.sort(num));
+s.o.pln(Arrays .to string (number));
+s.o.pln(Arrays.fill,7);
+s.o.pln(Arrays.to string(mynum));
+Array.equals(marks,mynum));
+{{
+
+file handling.java(data permant)
+package filehandling;
+import java.io.BufferedReader;
+import java.io.FileReader;
+public class FileHandling{
+string filename ="source file copy save folder name\\test.txt";
+public void writeHelloWorld(){
+
+}
+public void readfile(){
+try {
+
+FileReader r = new FileReader(FileName);
+BufferedReader br= new BufferReader(r);
+String data = br.readLine();
+S.o.p(data);
+} catch (Exception e) {
+e.printStatckTrace();
+} finally {
+if (r !=null) {
+try {
+}
+}
+}
+startup.java
+package fileHandling;
+public class Startup {
+public static void main(String[] args){
+FileHandling f = new FileHandling();
+f.ReadFile();
+f=null;
+}}
+
+5)
+case 1:{
+s.o.pf("\n insert data,");
+scanner.nextLine();
+S.o.pf(""}

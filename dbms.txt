@@ -1,0 +1,26 @@
+RDBMS(RELATION DATABASE MANAGEMNET SYSYTEM)
+architecture of dbms
+client and server
+only client
+both in cloud
+
+data retrival language(DRL)
+select
+data definition language(DDL)
+create,alter,drop,truncate,rename
+data manipulation language(DML)
+insert,delete,update
+transcation control language(TCL)
+commit,rollback,savepoint
+data control language(DCL)
+grant,revoke
+
+modifying a column datatype
+alter table
+ adding a column at first
+
+alter table tablename add column columname datatype first;
+ adding a column where u need
+
+alter table tablename add column columnname
+datatype after columnname;
